@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Chen — Full-Stack Developer & AI Builder</title>
+  <meta name="description" content="Personal website of Alex Chen — Full-Stack Engineer specializing in web applications, automation, and practical AI systems. Chat with my AI assistant to learn more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Subtle background glow -->
+  <div class="bg-ambient" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">AC</span>
+        <span class="brand-name">Alex Chen</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle light/dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button id="navAskAiBtn" class="btn btn-primary btn-sm" type="button">
+          <span class="pulse-dot"></span>
+          Ask My AI
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            Based in Taipei · Open to interesting collaborations
+          </div>
+
+          <h1>
+            Hi, I'm <span class="gradient-text">Alex Chen</span>.<br />
+            I build thoughtful software &amp; practical AI tools.
+          </h1>
+
+          <p class="hero-lead">
+            I'm a Full-Stack Developer with 5+ years of experience turning complex ideas into fast, reliable web products. Curious about my background, projects, or availability? Ask my AI concierge anytime.
+          </p>
+
+          <div class="hero-cta">
+            <button id="heroChatBtn" class="btn btn-primary" type="button">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+              Chat with My AI Assistant
+            </button>
+            <a href="#projects" class="btn btn-secondary">Explore Projects</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong>5+ yrs</strong>
+              <span>Full-Stack Dev</span>
+            </div>
+            <div class="metric">
+              <strong>20+</strong>
+              <span>Shipped Products</span>
+            </div>
+            <div class="metric">
+              <strong>24/7</strong>
+              <span>AI Concierge</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Quick profile card">
+          <div class="profile-header">
+            <div class="avatar" aria-hidden="true">AC</div>
+            <div>
+              <h2 class="profile-name">Alex Chen</h2>
+              <p class="profile-role">Senior Full-Stack Engineer</p>
+            </div>
+          </div>
+
+          <ul class="profile-facts">
+            <li>
+              <span class="fact-label">Focus</span>
+              <span class="fact-value">TypeScript, React, Python, LLM Workflows</span>
+            </li>
+            <li>
+              <span class="fact-label">Languages</span>
+              <span class="fact-value">English, Mandarin Chinese</span>
+            </li>
+            <li>
+              <span class="fact-label">Interests</span>
+              <span class="fact-value">Minimalist UI, Automation, Pour-over Coffee</span>
+            </li>
+            <li>
+              <span class="fact-label">Assistant</span>
+              <span class="fact-value">Powered by Claude Haiku via Apps Script</span>
+            </li>
+          </ul>
+
+          <div class="quick-prompts">
+            <p class="quick-prompts-title">Try asking my AI assistant:</p>
+            <div class="chip-row">
+              <button class="prompt-chip" data-prompt="Can you give me a quick summary of who Alex is?">Who is Alex?</button>
+              <button class="prompt-chip" data-prompt="What are Alex's strongest technical skills?">Tech stack</button>
+              <button class="prompt-chip" data-prompt="Tell me about Alex's favorite project.">Top project</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">01 / About Me</span>
+          <h2>Engineering clarity out of complexity</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text card">
+            <p>
+              I started coding in university because I loved the feeling of sketching an idea on paper and making it clickable by midnight. Over the last five years, I've worked across early-stage startups and product teams building SaaS dashboards, internal automation pipelines, and developer tools.
+            </p>
+            <p>
+              Right now, I focus heavily on bridging clean frontend craft with lightweight serverless backends and LLM-powered assistants. I believe great software respects the user's time—fast load times, clear copy, and zero unnecessary friction.
+            </p>
+            <p>
+              Outside of work, you can usually find me cycling along Taipei's riverside trails, dialing in a new single-origin pour-over, or tinkering with weekend side projects.
+            </p>
+          </div>
+
+          <div class="values-grid">
+            <div class="card value-card">
+              <h3>Product-First Mindset</h3>
+              <p>I care just as much about why we're building a feature and how it feels to use as the architecture underneath.</p>
+            </div>
+            <div class="card value-card">
+              <h3>Lean &amp; Maintainable</h3>
+              <p>Simple, well-documented systems outlast over-engineered abstractions. Static frontends + serverless APIs are a favorite combo.</p>
+            </div>
+            <div class="card value-card">
+              <h3>Continuous Learner</h3>
+              <p>From modern CSS and Web APIs to agentic reasoning models, I actively experiment and share notes with my team.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">02 / Capabilities</span>
+          <h2>Skills &amp; Tech Stack</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card">
+            <h3>Frontend Craft</h3>
+            <p class="skill-desc">Accessible, responsive interfaces with crisp motion and resilient state handling.</p>
+            <div class="tag-list">
+              <span>HTML5 / CSS3</span>
+              <span>TypeScript</span>
+              <span>React / Next.js</span>
+              <span>Tailwind CSS</span>
+              <span>Design Systems</span>
+            </div>
+          </article>
+
+          <article class="card skill-card">
+            <h3>Backend &amp; Serverless</h3>
+            <p class="skill-desc">Pragmatic APIs, auth flows, webhooks, and low-ops serverless deployments.</p>
+            <div class="tag-list">
+              <span>Node.js</span>
+              <span>Python / FastAPI</span>
+              <span>Google Apps Script</span>
+              <span>PostgreSQL</span>
+              <span>REST &amp; JSON APIs</span>
+            </div>
+          </article>
+
+          <article class="card skill-card">
+            <h3>AI &amp; Automation</h3>
+            <p class="skill-desc">Integrating LLMs into real workflows with structured prompts and multi-turn context.</p>
+            <div class="tag-list">
+              <span>OpenRouter API</span>
+              <span>Claude Haiku</span>
+              <span>Reasoning Pipelines</span>
+              <span>Google Workspace</span>
+              <span>GitHub Actions</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">03 / Selected Work</span>
+          <h2>Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-badge">AI Concierge</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Zero-Server Personal AI Portfolio</h3>
+            <p>
+              A static GitHub Pages personal site paired with a Google Apps Script backend proxy that securely calls OpenRouter (Claude Haiku 5.5) with multi-turn reasoning preservation.
+            </p>
+            <div class="tag-list">
+              <span>GitHub Pages</span>
+              <span>Apps Script</span>
+              <span>OpenRouter</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-badge">SaaS Platform</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3>PulseOps Workflow Tracker</h3>
+            <p>
+              Built an internal operations dashboard that reduced manual weekly reporting by 65% through automated Sheets syncing, Slack digests, and role-based metrics.
+            </p>
+            <div class="tag-list">
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>FastAPI</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-badge">Open Source</span>
+              <span class="project-year">2024</span>
+            </div>
+            <h3>SnapNotes Markdown Studio</h3>
+            <p>
+              A distraction-free local-first notes workspace with instant live preview, keyboard-first navigation, and one-click export to clean static HTML.
+            </p>
+            <div class="tag-list">
+              <span>Vanilla JS</span>
+              <span>IndexedDB</span>
+              <span>CSS Grid</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">04 / Journey</span>
+          <h2>Experience &amp; Education</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item card">
+            <div class="timeline-meta">
+              <span class="timeline-period">2023 — Present</span>
+              <span class="timeline-org">CloudBridge Studio · Taipei</span>
+            </div>
+            <h3>Senior Full-Stack Engineer</h3>
+            <p>
+              Leading frontend architecture and AI integration initiatives across customer-facing web apps. Mentored 4 junior engineers and introduced automated CI previews on GitHub.
+            </p>
+          </div>
+
+          <div class="timeline-item card">
+            <div class="timeline-meta">
+              <span class="timeline-period">2021 — 2023</span>
+              <span class="timeline-org">NovaFlow Tech · Remote</span>
+            </div>
+            <h3>Software Developer</h3>
+            <p>
+              Designed and shipped core analytics views, REST API integrations, and Google Workspace automation scripts for B2B clients.
+            </p>
+          </div>
+
+          <div class="timeline-item card">
+            <div class="timeline-meta">
+              <span class="timeline-period">2017 — 2021</span>
+              <span class="timeline-org">National Tech University</span>
+            </div>
+            <h3>B.S. in Computer Science &amp; Information Engineering</h3>
+            <p>
+              Focused on human-computer interaction, distributed web systems, and natural language processing electives.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-box card">
+        <div>
+          <span class="eyebrow">05 / Get in Touch</span>
+          <h2>Let's build something together</h2>
+          <p class="contact-lead">
+            Have a project in mind, a role to discuss, or just want to say hello? Reach out directly or ask my AI assistant in the corner for quick answers right away.
+          </p>
+          <div class="contact-links">
+            <a class="btn btn-secondary" href="mailto:alex.chen.demo@example.com">alex.chen.demo@example.com</a>
+            <a class="btn btn-secondary" href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
+        <div class="contact-ai-cta">
+          <p>Want instant answers about my work history, skills, or availability?</p>
+          <button id="contactChatBtn" class="btn btn-primary" type="button">Open AI Customer Service</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="yearSpan">2026</span> Alex Chen. Hosted on GitHub Pages · AI powered by Google Apps Script &amp; Claude Haiku.</p>
+    </div>
+  </footer>
+
+  <!-- AI Customer Service Floating Widget -->
+  <div class="chat-widget" id="chatWidget">
+    <button
+      id="chatLauncher"
+      class="chat-launcher"
+      type="button"
+      aria-label="Open AI Customer Service Chat"
+      aria-expanded="false"
+      aria-controls="chatPanel"
+    >
+      <span class="launcher-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+        </svg>
+      </span>
+      <span class="launcher-label">Ask Alex's AI</span>
+    </button>
+
+    <section
+      id="chatPanel"
+      class="chat-panel"
+      role="dialog"
+      aria-label="Alex's AI Customer Service"
+      hidden
+    >
+      <header class="chat-header">
+        <div class="chat-title-group">
+          <div class="chat-avatar" aria-hidden="true">AI</div>
+          <div>
+            <h3>Alex's AI Concierge</h3>
+            <p class="chat-subtitle">
+              <span class="online-dot"></span>
+              Powered by Claude Haiku 5.5
+            </p>
+          </div>
+        </div>
+        <div class="chat-header-actions">
+          <button id="chatConfigBtn" class="chat-icon-btn" type="button" title="Configure Apps Script Endpoint" aria-label="Configure Apps Script Endpoint">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+            </svg>
+          </button>
+          <button id="chatResetBtn" class="chat-icon-btn" type="button" title="Reset conversation" aria-label="Reset conversation">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="1 4 1 10 7 10"></polyline>
+              <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+            </svg>
+          </button>
+          <button id="chatCloseBtn" class="chat-icon-btn" type="button" title="Close chat" aria-label="Close chat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Optional settings drawer to test GAS URL locally without editing app.js -->
+      <div id="chatSettingsDrawer" class="chat-settings" hidden>
+        <label for="gasUrlInput">Google Apps Script Web App URL</label>
+        <div class="chat-settings-row">
+          <input
+            id="gasUrlInput"
+            type="url"
+            placeholder="https://script.google.com/macros/s/.../exec"
+            autocomplete="off"
+          />
+          <button id="saveGasUrlBtn" class="btn btn-primary btn-sm" type="button">Save</button>
+        </div>
+        <p class="chat-settings-hint">
+          For production on GitHub Pages, paste this URL into <code>APPS_SCRIPT_URL</code> inside <code>app.js</code>.
+        </p>
+      </div>
+
+      <div id="chatMessages" class="chat-messages" aria-live="polite"></div>
+
+      <div id="chatSuggestions" class="chat-suggestions">
+        <button class="suggestion-pill" data-prompt="Introduce Alex in 3 bullet points.">Introduce Alex</button>
+        <button class="suggestion-pill" data-prompt="What projects has Alex built?">Projects</button>
+        <button class="suggestion-pill" data-prompt="What is Alex's work experience?">Experience</button>
+        <button class="suggestion-pill" data-prompt="Is Alex available for freelance or full-time work?">Availability</button>
+      </div>
+
+      <form id="chatForm" class="chat-input-bar">
+        <textarea
+          id="chatInput"
+          rows="1"
+          placeholder="Ask anything about Alex..."
+          aria-label="Message Alex's AI assistant"
+          required
+        ></textarea>
+        <button id="chatSendBtn" class="chat-send-btn" type="submit" aria-label="Send message">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </form>
+    </section>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
